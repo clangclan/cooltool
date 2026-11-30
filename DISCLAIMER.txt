@@ -1,0 +1,50 @@
+================================================================================
+cooltool 면책 고지 / DISCLAIMER
+================================================================================
+
+[한국어]
+1. 용도 제한
+   cooltool은 로켓 연소기 재생냉각의 초기 개념설계·파라미터 탐색·후보 비교를
+   위한 1차원 기반 근사 해석 도구입니다.
+
+2. 보증 부인
+   본 소프트웨어와 출력 결과(벽온도, 열유속, 압력손실, 비등/CHF 참고값 등)는
+   "있는 그대로(AS IS)" 제공되며, 정확성·완전성·특정 목적 적합성에 대한
+   어떠한 명시적 또는 묵시적 보증도 하지 않습니다.
+
+3. 안전·인증 사용 금지
+   본 도구의 결과만으로 비행 하드웨어의 최종 설계 확정, 구조 건전성·수명
+   판정, 안전 인증 또는 시험 허가를 수행해서는 안 됩니다. 최종 설계와
+   안전 판정은 반드시 3차원 열유체 해석(CHT), 구조/열피로 해석, 지상 연소시험
+   등 독립적인 고충실도 검증을 통해 수행해야 합니다.
+
+4. 책임 한계
+   본 소프트웨어의 사용 또는 결과 해석으로 인해 발생하는 직·간접적 손해에
+   대해 개발자 및 배포자는 책임을 지지 않습니다.
+
+--------------------------------------------------------------------------------
+
+[English]
+1. Intended Scope
+   cooltool is a 1-D-based approximate engineering tool intended for preliminary
+   sizing, parametric trade studies, and candidate ranking of regeneratively
+   cooled rocket chambers.
+
+2. No Warranty
+   This software and all of its outputs (wall temperatures, heat fluxes,
+   pressure drops, boiling/CHF reference values, etc.) are provided "AS IS",
+   without warranty of any kind, express or implied, including merchantability
+   or fitness for a particular purpose.
+
+3. Not for Certification or Final Qualification
+   Outputs from cooltool must NOT be used as the sole basis for final hardware
+   design sign-off, structural/life qualification, flight certification, or
+   test safety approval. Final designs and safety decisions must be verified
+   independently via high-fidelity 3-D conjugate heat transfer (CHT),
+   structural/thermal-fatigue analysis, and hot-fire testing.
+
+4. Limitation of Liability
+   In no event shall the authors or distributors be liable for any direct or
+   indirect damages arising from the use of this software or reliance on its
+   results.
+================================================================================

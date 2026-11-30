@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cooltool"
+version = "1.0.0"
+description = "1-D/2.5-D rocket engine regenerative-cooling thermal-hydraulic analyzer with automatic STEP/STL channel recognition"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.14"
+authors = [{ name = "clangclan" }]
+keywords = ["rocket", "regenerative-cooling", "heat-transfer", "propulsion", "cad", "step", "stl"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "matplotlib>=3.8,<4",
+    "cantera>=3.0,<4",
+    "CoolProp>=6.6,<9",
+    "cascadio>=0.1,<0.2",
+    "wgpu>=0.33,<0.35",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10",
+]
+
+[project.urls]
+Homepage = "https://github.com/clangclan/cooltool"
+Repository = "https://github.com/clangclan/cooltool"
+Issues = "https://github.com/clangclan/cooltool/issues"
+
+[project.scripts]
+cooltool = "cooltool.launch:main"
+cooltool-cli = "cooltool.cli:main"
+
+[project.gui-scripts]
+cooltool-gui = "cooltool.launch:main"
+
+[tool.setuptools.packages.find]
+include = ["cooltool*"]
+
+[tool.setuptools.package-data]
+cooltool = ["data/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

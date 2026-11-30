@@ -49,11 +49,17 @@ cooltool-cli = "cooltool.cli:main"
 [project.gui-scripts]
 cooltool-gui = "cooltool.launch:main"
 
-[tool.setuptools.packages.find]
-include = ["cooltool*"]
+# docs/ is installed as cooltool/docs so the in-app manual also works after a regular pip / uv install
+[tool.setuptools]
+packages = ["cooltool", "cooltool.docs"]
+
+[tool.setuptools.package-dir]
+cooltool = "cooltool"
+"cooltool.docs" = "docs"
 
 [tool.setuptools.package-data]
 cooltool = ["data/*.npz"]
+"cooltool.docs" = ["*.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -38,7 +38,7 @@ ROOT = os.path.dirname(os.path.abspath(sys.executable)) if _COMPILED else os.pat
 
 
 def _doc_path(name):
-    for base in (ROOT, os.path.dirname(HERE), getattr(sys, '_MEIPASS', '')):
+    for base in (ROOT, os.path.dirname(HERE), HERE, getattr(sys, '_MEIPASS', '')):   # HERE: regular pip install
         if base:
             p = os.path.join(base, 'docs', name)
             if os.path.exists(p):

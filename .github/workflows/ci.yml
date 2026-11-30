@@ -12,7 +12,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [windows-latest, ubuntu-latest]
-        python-version: ["3.13"]
+        python-version: ["3.11", "3.12", "3.13"]
 
     runs-on: ${{ matrix.os }}
 
@@ -28,6 +28,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e ".[dev]"
+
+      - name: Check the files of a regular (non-editable) install
+        run: |
+          python -m pip install --no-deps --target wheel_check .
+          python -c "import pathlib; d = pathlib.Path('wheel_check/cooltool'); miss = [n for n in ('docs/manual_ko.md', 'docs/manual_en.md', 'data/ipa_table.npz') if not (d / n).is_file()]; assert not miss, miss"
 
       - name: Run test suite
         run: pytest -q

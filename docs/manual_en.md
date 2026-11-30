@@ -301,6 +301,8 @@ loop matches the wall temperatures and the wall-layer factors.
 | Jacket static pressure drop `ΔP` | +22.6 % (+8.9 % with STEP recognition) |
 | Chamber pressure `Pc` | −0.4 % |
 
+The table compares runs on the same geometry array (only the ΔP value in parentheses includes STEP recognition). With geometry recognised from a STEP/STL model, the recognition error is added, and the differences in total heat load and coolant outlet temperature can be larger than listed.
+
 **Limitations**
 
 - **Gas side:**
